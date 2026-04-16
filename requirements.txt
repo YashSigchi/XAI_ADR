@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+numpy
+torch
+scikit-learn
+lime
+captum
+matplotlib
+scipy
+shap
+pydantic
+python-multipart
+streamlit
+requests
+pandas
+pillow
